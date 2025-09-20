@@ -1,0 +1,63 @@
+{
+  "title": "DeepAI Code Snippet",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "autoupdate": true,
+  "autosave": false,
+  "autotest": false,
+  "delay": 1500,
+  "formatOnsave": false,
+  "view": "split",
+  "mode": "full",
+  "theme": "dark",
+  "layout": "responsive",
+  "recoverUnsaved": true,
+  "showSpacing": false,
+  "welcome": true,
+  "readonly": false,
+  "allowLangChange": true,
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>Vampire VTuber Schedule</title>\n<!-- Google Fonts for elegant typography -->\n<link href=\"https://fonts.googleapis.com/css2?family=Gloock&family=Orbitron:wght@500&display=swap\" rel=\"stylesheet\">\n<style>\n  /* Reset some default styles */\n  * {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n  }\n\n  body {\n    font-family: 'Orbitron', 'Gloock', serif;\n    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);\n    color: #f0f0f0;\n    line-height: 1.6;\n    padding: 20px;\n  }\n\n  header {\n    text-align: center;\n    padding: 30px 10px;\n    background: rgba(0, 0, 0, 0.6);\n    border-radius: 15px;\n    border: 2px solid #8b0000;\n    box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);\n  }\n\n  h1 {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 3em;\n    color: #cc0000;\n    text-shadow: 0 0 10px #cc0000, 0 0 20px #8b0000;\n  }\n\n  .schedule {\n    max-width: 1300px;\n    margin: 20px auto;\n    display: grid;\n    gap: 20px;\n  }\n\n  /* Style for each day block */\n  .day {\n    background: #222;\n    border-radius: 15px;\n    border: 2px solid #8b0000;\n    box-shadow: 0 0 15px rgba(139, 0, 0, 0.7);\n    padding: 15px;\n    transition: transform 0.2s, box-shadow 0.2s;\n  }\n\n  .day:hover {\n    transform: translateY(-5px);\n    box-shadow: 0 0 25px rgba(139, 0, 0, 1);\n  }\n\n  .day-header {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 1.8em;\n    color: #ff4d4d;\n    text-shadow: 0 0 8px #ff4d4d, 0 0 12px #660000;\n    margin-bottom: 10px;\n    padding-bottom: 5px;\n    border-bottom: 2px solid #8b0000;\n  }\n\n  .activities {\n    padding-left: 10px;\n  }\n\n  /* Style each activity row */\n  .activity {\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    padding: 8px 0;\n    border-bottom: 1px solid #444;\n  }\n\n  .activity:last-child {\n    border-bottom: none;\n  }\n\n  .time {\n    font-family: 'Gloock', serif;\n    font-size: 1.1em;\n    color: #ffe4e1;\n    min-width: 180px;\n    font-weight: bold;\n  }\n\n  .desc {\n    flex: 1;\n    padding-left: 15px;\n    font-size: 1em;\n    color: #eee;\n  }\n\n  /* Special style for Off Day (Thursday) */\n  .off-day {\n    background: #2a2a2a;\n    border-color: #4b0000;\n  }\n\n  /* Alarm section styles */\n  .alarm-section {\n    margin-top: 40px;\n    text-align: center;\n    background: rgba(0, 0, 0, 0.6);\n    padding: 20px;\n    border-radius: 15px;\n    border: 2px solid #8b0000;\n    box-shadow: 0 0 20px rgba(139, 0, 0, 0.7);\n    max-width: 600px;\n    margin-left: auto;\n    margin-right: auto;\n  }\n\n  .alarm-section h2 {\n    font-family: 'Orbitron', sans-serif;\n    font-size: 2em;\n    color: #ff4d4d;\n    margin-bottom: 15px;\n    text-shadow: 0 0 8px #ff4d4d, 0 0 12px #660000;\n  }\n\n  input[type=\"time\"] {\n    padding: 10px;\n    font-size: 1.2em;\n    border-radius: 10px;\n    border: 2px solid #8b0000;\n    background: #111;\n    color: #f0f0f0;\n  }\n\n  button {\n    padding: 10px 20px;\n    margin-left: 15px;\n    font-size: 1.2em;\n    border: none;\n    border-radius: 10px;\n    background-color: #8b0000;\n    color: #f0f0f0;\n    cursor: pointer;\n    transition: background 0.3s, transform 0.2s;\n  }\n\n  button:hover {\n    background-color: #a00000;\n    transform: scale(1.05);\n  }\n\n  /* Responsive adjustments */\n  @media(max-width: 768px){\n    .activity {\n      flex-direction: column;\n      align-items: flex-start;\n    }\n    .time {\n      min-width: auto;\n      margin-bottom: 5px;\n    }\n    .alarm-section {\n      padding: 15px;\n    }\n  }\n</style>\n</head>\n<body>\n\n<header>\n  <h1>Vampire VTuber Weekly Schedule</h1>\n</header>\n\n<div class=\"schedule\">\n\n  <!-- Workdays -->\n  <div class=\"day\">\n    <div class=\"day-header\">Monday, Tuesday, Wednesday, Friday, Saturday, Sunday</div>\n    <div class=\"activities\">\n      <div class=\"activity\"><div class=\"time\">5:30 AM – 6:00 AM</div><div class=\"desc\">🛌 Wake up & stretch</div></div>\n      <div class=\"activity\"><div class=\"time\">6:00 AM – 6:30 AM</div><div class=\"desc\">🚿 Shower & breakfast</div></div>\n      <div class=\"activity\"><div class=\"time\">6:30 AM – 7:15 AM</div><div class=\"desc\">🎮 Gaming session (record content)</div></div>\n      <div class=\"activity\"><div class=\"time\">7:15 AM – 7:30 AM</div><div class=\"desc\">✍️ Content idea jot-down</div></div>\n      <div class=\"activity\"><div class=\"time\">7:30 AM – 8:00 AM</div><div class=\"desc\">🏃 Travel / prep for work</div></div>\n      <div class=\"activity\"><div class=\"time\">8:00 AM – 9:00 PM</div><div class=\"desc\">💼 Work</div></div>\n      <div class=\"activity\"><div class=\"time\">9:15 PM – 9:45 PM</div><div class=\"desc\">🎮 Gaming / Recording</div></div>\n      <div class=\"activity\"><div class=\"time\">9:45 PM – 10:15 PM</div><div class=\"desc\">✂️ Edit / Clip content</div></div>\n      <div class=\"activity\"><div class=\"time\">10:15 PM – 10:30 PM</div><div class=\"desc\">🎧 Relax (music/scroll)</div></div>\n      <div class=\"activity\"><div class=\"time\">10:30 PM – 5:30 AM</div><div class=\"desc\">😴 Sleep</div></div>\n    </div>\n  </div>\n\n  <!-- Thursday OFF DAY & Night Stream -->\n  <div class=\"day off-day\">\n    <div class=\"day-header\">Thursday (OFF DAY & Night Stream)</div>\n    <div class=\"activities\">\n      <div class=\"activity\"><div class=\"time\">8:00 AM – 9:00 AM</div><div class=\"desc\">🛌 Wake up + breakfast</div></div>\n      <div class=\"activity\"><div class=\"time\">9:00 AM – 12:00 PM</div><div class=\"desc\">🎮 Gaming (clips & highlights)</div></div>\n      <div class=\"activity\"><div class=\"time\">12:00 PM – 1:00 PM</div><div class=\"desc\">🍴 Lunch</div></div>\n      <div class=\"activity\"><div class=\"time\">1:00 PM – 3:00 PM</div><div class=\"desc\">✂️ Edit / Thumbnails / Plan</div></div>\n      <div class=\"activity\"><div class=\"time\">3:00 PM – 5:00 PM</div><div class=\"desc\">🎨 Relax / Hobbies</div></div>\n      <div class=\"activity\"><div class=\"time\">5:00 PM – 6:00 PM</div><div class=\"desc\">🏃 Exercise</div></div>\n      <div class=\"activity\"><div class=\"time\">6:00 PM – 7:00 PM</div><div class=\"desc\">🍽️ Dinner</div></div>\n      <div class=\"activity\"><div class=\"time\">7:00 PM – 8:00 PM</div><div class=\"desc\">🖥️ Stream setup</div></div>\n      <div class=\"activity\"><div class=\"time\">8:00 PM – 11:00 PM</div><div class=\"desc\">🎥 Night Live Stream</div></div>\n      <div class=\"activity\"><div class=\"time\">11:00 PM – 11:30 PM</div><div class=\"desc\">📂 Post-stream wrap-up</div></div>\n      <div class=\"activity\"><div class=\"time\">11:30 PM – 5:30 AM</div><div class=\"desc\">😴 Sleep</div></div>\n    </div>\n  </div>\n\n</div>\n\n<!-- Alarm Section -->\n<div class=\"alarm-section\">\n  <h2>Set Your Alarm</h2>\n  <input type=\"time\" id=\"alarmTime\" /> \n  <button onclick=\"setAlarm()\">Set Alarm</button>\n  <p id=\"alarmMessage\"></p>\n</div>\n\n<script>\n  let alarmTimeout;\n\n  function setAlarm() {\n    const alarmInput = document.getElementById('alarmTime').value;\n    const message = document.getElementById('alarmMessage');\n\n    if (!alarmInput) {\n      message.textContent = \"Please select a time!\";\n      return;\n    }\n    if (alarmTimeout) clearTimeout(alarmTimeout);\n\n    message.textContent = `Alarm set for ${alarmInput}.`;\n\n    const now = new Date();\n    const [hours, minutes] = alarmInput.split(':').map(Number);\n    const alarmTime = new Date();\n\n    alarmTime.setHours(hours, minutes, 0, 0);\n    if (alarmTime <= now) alarmTime.setDate(alarmTime.getDate() + 1);\n\n    const timeout = alarmTime - now;\n\n    alarmTimeout = setTimeout(() => {\n      alert(\"🛎️ Wake up! Your Vampire VTuber schedule awaits!\");\n      message.textContent = \"Alarm ringing!\";\n    }, timeout);\n  }\n</script>\n\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "tools": {
+    "enabled": "all",
+    "active": "console",
+    "status": "open"
+  },
+  "zoom": 1,
+  "processors": [],
+  "customSettings": {},
+  "useTabs": false,
+  "tabSize": 2,
+  "lineNumbers": true,
+  "wordWrap": false,
+  "closeBrackets": true,
+  "foldRegions": false,
+  "semicolons": true,
+  "singleQuote": false,
+  "trailingComma": true,
+  "emmet": true,
+  "enableAI": false,
+  "version": "46"
+}
